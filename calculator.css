@@ -1,0 +1,80 @@
+:root{
+    light-color:#ff5264;
+    dark-color:#5f5e71;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100;
+    background-color: #a7a5a5;
+}
+
+.calculator{
+    background-color: #fff;
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4,60px);
+    box-shadow: 0 0 30px ;
+}
+
+.calculator .value{
+    color: var(dark-color);
+    border: none;
+    grid-column: span 4;
+    font-size: 25px;
+    padding: 30px 20px;
+    text-align: right;
+    border-bottom: 1.5px solid #ada7a7;
+}
+
+.calculator .value:focus{
+    outline: 2px solid black;
+}
+
+.calculator span{
+    display: grid;
+    place-items: center;
+    width: 60px;
+    height: 60px;
+    text-transform: uppercase;
+    color: var(dark-color);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.calculator span:active{
+  color: var(--light-color);
+}
+
+.calculator span.clear{
+ grid-column: span 3
+};
+
+.calculator span.bottom-btn{
+  background-color: var(--dark-color);
+  color:#fff
+};
+
+.calculator span.bottom-btn:active{
+    color: #fff;
+    background: color #3f3f4a;
+}
+
+.calculator span.equal{
+    background-color: var(--light-color);
+   
+}
+
+.calculator span.equal:active{
+    color: #fff;
+    background-color: #da283b;
+}
